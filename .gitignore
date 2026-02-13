@@ -1,0 +1,15 @@
+# Backend
+backend/node_modules/
+backend/.env
+
+# Flutter Build & Tools
+frontend/auth_app/build/
+frontend/auth_app/.dart_tool/
+
+# IDE (Android Studio / IntelliJ)
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
